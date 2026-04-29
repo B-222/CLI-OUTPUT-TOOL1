@@ -1,0 +1,39 @@
+RUN 1:
+Command:
+python log_tool.py --level ERROR
+Terminal Output:
+Valid lines scanned: 101150
+Lines written: 8122
+Output file: filtered_logs.txt
+
+RUN 2:
+Command:
+python log_tool.py --service auth --out auth_logs.txt
+Terminal Output:
+Valid lines scanned: 101150
+Lines written: 4996
+Output file: auth_logs.txt
+
+RUN 3:
+Command:
+python log_tool.py --level WARN --service api --out warn_api.txt
+Terminal Output:
+Valid lines scanned: 101150
+Lines written: 1016
+Output file: warn_api.txt
+
+RUN 4:
+Command:
+python log_tool.py --level INFO
+Terminal Output:
+Valid lines scanned: 101150
+Lines written: 72790
+Output file: filtered_logs.txt
+
+RUN 5:
+Command:
+python log_tool.py --service db --out db_logs.txt
+Terminal Output:
+Valid lines scanned: 101150
+Lines written: 5000
+Output file: db_logs.txt
